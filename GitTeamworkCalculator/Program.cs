@@ -97,9 +97,9 @@ namespace GitTeamworkCalculator
         static void Division()
         {
             if (B != 0)
-                Console.WriteLine("Результат: " + (A / B));
+                Console.WriteLine("Результат деления: " + (A / B));
             else
-                Console.WriteLine("На ноль делить нельзя!");
+                Console.WriteLine("Ошибка! На ноль делить нельзя!");
         }
     }
 }
