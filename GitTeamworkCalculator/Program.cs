@@ -86,7 +86,7 @@ namespace GitTeamworkCalculator
 
         static void Subtraction()
         {
-            Console.WriteLine("Результат: " + (A - B));
+            Console.WriteLine("Результат вычитания: " + (A - B));
         }
 
         static void Multiplication()
