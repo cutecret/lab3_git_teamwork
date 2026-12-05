@@ -72,7 +72,11 @@ namespace GitTeamworkCalculator
         static void InputB()
         {
             Console.Write("Введите B: ");
-            B = Convert.ToDouble(Console.ReadLine());
+
+            while (!double.TryParse(Console.ReadLine(), out B))
+            {
+                Console.Write("Ошибка! Введите число B: ");
+            }
         }
 
         static void Addition()
