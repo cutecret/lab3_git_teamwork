@@ -66,7 +66,11 @@ namespace GitTeamworkCalculator
         static void InputA()
         {
             Console.Write("Введите A: ");
-            A = Convert.ToDouble(Console.ReadLine());
+
+            while (!double.TryParse(Console.ReadLine(), out A))
+            {
+                Console.Write("Ошибка! Введите число A: ");
+            }
         }
 
         static void InputB()
